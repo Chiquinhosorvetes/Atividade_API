@@ -83,8 +83,3 @@ Authorization: Bearer <jwt_token>
 ![Logout](Prints/Logout.png)
 
 ---
-
-# Clonar o repositório
-
-```bash
-git 
